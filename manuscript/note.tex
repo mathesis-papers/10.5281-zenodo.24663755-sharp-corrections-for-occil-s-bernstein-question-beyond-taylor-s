@@ -1,0 +1,93 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp corrections for Occil's Bernstein question: beyond Taylor's counterexample},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Bernstein degree elevation and bounded curvature; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+
+\title{Sharp corrections for Occil's Bernstein question:\\beyond Taylor's counterexample}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{29 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend Jessica Taylor's counterexample to Peter Occil's two convex Bernstein corrections, posed in the first item after the final ``Prove or disprove'' in ``Other Questions'' of the 17 October 2026 version of \emph{Open Questions on the Bernoulli Factory Problem}. For symmetric strictly convex quadratics both proposed increments have a negative Bernstein coefficient in every representation degree. For convex functions with $M$-Lipschitz derivative, the least uniform correction $c/n$ making the increment from degree $n$ to degree $m>n$ coefficientwise nonnegative is $c=M\lfloor m^2/4\rfloor/[2m(m-1)]$. The bound comes from the variance of sampling without replacement and gives uniform convergence from below. It yields the sharp constant $M/6$ for dyadic doublings starting at $n=2$, and recovers Occil's earlier $M/7$ bound for doublings starting at $n=4$.
+\end{abstract}
+
+\section{Occil's two corrections}
+Put $p_{n,k}(x)=\binom nk x^k(1-x)^{n-k}$ and $B_nf=\sum_{k=0}^n f(k/n)p_{n,k}$. These basis polynomials are linearly independent: in increasing $k$ their least monomial degrees are $k$, with nonzero leading entries in that triangular ordering. Occil asked whether for convex $f:[0,1]\to(0,1]$ subtracting the maximum of $|B_nf-f|$ yields lower approximants whose dyadic increments have nonnegative coefficients in degree $2n$. He asked the same for subtracting the absolute error at $1/2$ when $f$ is symmetric~\cite{occil-original}. Occil later credited Taylor with the counterexample $1/2+(x-1/2)^2$~\cite{occil-update}.
+
+For $f(x)=b+a(x-1/2)^2$, where $a,b>0$ and $b+a/4\le1$, the binomial variance formula gives $B_nf-f=a x(1-x)/n$. Both recipes subtract $a/(4n)$. Their common corrected polynomial is $f-a(x-1/2)^2/n$, so it does converge uniformly from below. Its $2n$-minus-$n$ increment is $a(x-1/2)^2/(2n)$, which is nonzero but vanishes at $1/2$. Every $p_{d,j}(1/2)$ is positive, so the increment cannot have all coefficients nonnegative in any degree $d\ge2$. The obstruction is at an interior zero, not at a particular representation degree.
+
+The two recipes differ on the lower-bound condition. For continuous convex $f$, $B_nf\ge f$ by Jensen, and subtracting the maximum error puts the result below $f$ with uniform error at most $\|B_nf-f\|_\infty\to0$~\cite[Proposition~5]{nacu-peres}. The midpoint recipe need not stay below $f$. For $f(x)=1/2+(x-1/2)^4$, one has $B_2f(x)=1/2+[(1-x)^2+x^2]/16$. The errors at $1/2$ and $1/4$ are $1/32$ and $9/256$, respectively, so subtracting the midpoint error leaves a surplus of $1/256$ at $1/4$.
+
+\section{A sharp curvature bound}
+For real $c$ write $g_n=B_nf-c/n$. We first work with real-valued $f$, so sharpness refers to the full curvature class.
+
+\begin{theorem}\label{thm:bound}
+Let $M\ge0$ and let $f$ be convex on $[0,1]$ with $M$-Lipschitz derivative. For positive integers $n<m$, write $A_{n,m,j}$ for the degree-$m$ coefficient of $B_nf-B_mf$ at index $0\le j\le m$. Then
+\begin{equation}\label{eq:gap}
+ 0\le A_{n,m,j}\le \frac M2\left(\frac1n-\frac1m\right)
+        \frac{j(m-j)}{m(m-1)}.
+\end{equation}
+The least $c$ that makes every degree-$m$ coefficient of $g_m-g_n$ nonnegative for every $f$ in the class is
+\begin{equation}\label{eq:sharp}
+ c_m=\frac{M\lfloor m^2/4\rfloor}{2m(m-1)}.
+\end{equation}
+For curvature-$M$ quadratics this threshold is exact for each $n<m$. If $c\ge M/8$, then $0\le f-g_n\le c/n$ on $[0,1]$.
+\end{theorem}
+
+\begin{proof}
+Multiplying the degree-$n$ basis by $(x+(1-x))^{m-n}$ shows that the degree-$m$ coefficient of $B_nf$ at $j$ is $\mathbb E[f(Y)]$, where $Y=K/n$ and
+\[
+ \mathbb P(K=k)=\frac{\binom nk\binom{m-n}{j-k}}{\binom mj}.
+\]
+Here out-of-range binomial coefficients are zero. This is the number of successes in $n$ draws without replacement from $m$ positions with $j$ successes. With $t=j/m$, a single indicator has mean $t$ and variance $t(1-t)$; two different indicators have covariance $j(j-1)/[m(m-1)]-t^2=-t(1-t)/(m-1)$. Summing variances and covariances gives
+\[
+ \mathbb E[Y]=t,\qquad
+ \operatorname{Var}(Y)=\frac{t(1-t)(m-n)}{n(m-1)}.
+\]
+Thus $A_{n,m,j}=\mathbb E[f(Y)]-f(t)$. Jensen's inequality for $f$ gives the lower bound. The function $Mx^2/2-f(x)$ is convex because $f'(y)-f'(x)\le M(y-x)$ for $y>x$. Applying Jensen's inequality to it gives the upper bound $(M/2)\operatorname{Var}(Y)$, equal to the right-hand side of \eqref{eq:gap}. For a quadratic with second derivative $M$, the latter convex function is affine, so equality holds for every $j$.
+
+The coefficient of $g_m-g_n$ is $c(1/n-1/m)-A_{n,m,j}$, since the degree-$m$ coefficients of a constant are all that constant. The maximum of $j(m-j)$ is $\lfloor m^2/4\rfloor$, which gives \eqref{eq:sharp}; equality for the quadratic proves necessity. Finally, for $Z=\operatorname{Bin}(n,x)/n$, the same two Jensen inequalities give $0\le B_nf(x)-f(x)\le M x(1-x)/(2n)\le M/(8n)$. This proves the uniform lower bound assertion.
+\end{proof}
+
+\begin{corollary}\label{cor:dyadic}
+The least common $c$ on all dyadic doublings $n\mapsto2n$ starting at a dyadic $n_0$ is $M n_0/[4(2n_0-1)]$. It is $M/4$, $M/6$ or $M/7$ for $n_0=1$, $2$ or $4$, respectively. For $M=2a$ the single-doubling threshold is $a n/[2(2n-1)]$. For $0<M<8$ these constants are sharp even when restricted to symmetric $f:[0,1]\to(0,1]$.
+\end{corollary}
+\begin{proof}
+For even $m$, \eqref{eq:sharp} is $Mm/[8(m-1)]$, nonincreasing in $m$; the first target degree is $2n_0$. For $0<M<8$, choose $0<b\le1-M/8$ and take $f(x)=b+(M/2)(x-1/2)^2$. It has second derivative $M$ and satisfies the range condition, so the same bounds are attained in that class.
+\end{proof}
+
+For the lower-polynomial construction question~\cite[``Main Question,'' item~1]{occil-original}, take $0<f<1$ and $c=M/6$. The degree-$n$ coefficients of $g_n$ and $B_nf$ lie in $[0,1]$ once $c/n\le\min f$. From that scale onward the former increase under dyadic elevation, and the latter decrease by \eqref{eq:gap}. They bound $f$ and differ by $c/n$. This gives the construction for convex functions with Lipschitz derivative, not for all continuous convex functions.
+
+For doubling, Nacu and Peres bound the absolute coefficient gap by one half of the curvature bound times the exact hypergeometric variance~\cite[Lemmas~4 and~6(ii)]{nacu-peres}. Occil gives the $M/(7n)$ offset at dyadic $n\ge4$ in his 2021 supplemental notes~\cite[Theorem~3]{occil-early}; the later version uses the unshifted upper sequence for convex functions~\cite[Proposition~1(2)]{occil-supp}. Theorem~\ref{thm:bound} treats arbitrary pairs of degrees and gives the exact worst-case constant, including optimality of Occil's offset at that starting scale.
+
+\begin{example}\label{ex:witness}
+For $a=1$, $b=1/4$, and $n=2$, either original recipe gives the degree-four increment vector $(1/16,0,-1/48,0,1/16)$. The vector follows from \eqref{eq:gap} with equality and $c=1/4$. Taylor's quadratic changes $b$ to $1/2$, leaving the increment unchanged.
+\end{example}
+
+\paragraph{Verification scope.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/23c6f709757dbfa225e07c5a6a38b5aafbab81ca/D5/S3/Analytic/SeriesInequalities/OccilBernsteinCorrectionRefutation.lean}{Lean file} proves the two degree-four coefficient refutations using Example~\ref{ex:witness}: \texttt{branch\_refutations} negates the coefficient assertions separately and \texttt{result} negates their conjunction. The other claims have written proofs here. The accompanying exact-arithmetic checks cover specified finite grids of degrees and examples.
+
+\begin{thebibliography}{9}
+\bibitem{occil-original} Peter Occil, \emph{Open Questions on the Bernoulli Factory Problem}, version of 17 October 2026, ``Other Questions,'' first item after the final ``Prove or disprove.'' \href{https://github.com/peteroupc/peteroupc.github.io/blob/ec9ea9783cd27a7169f0bf3e3e344286f14babe3/bernreq.md#L157-L159}{Dated source}.
+\bibitem{occil-update} Peter Occil, \emph{Open Questions on the Bernoulli Factory Problem}, version of 15 November 2026, ``Other Questions,'' paragraph following the convex correction assertion (crediting Jessica Taylor). \href{https://github.com/peteroupc/peteroupc.github.io/blob/f5bec1e80da1bc2374081916b8db04204db979de/bernreq.md#L159-L161}{Dated source}.
+\bibitem{occil-early} Peter Occil, \emph{Supplemental Notes for Bernoulli Factory Algorithms}, 19 February 2021 version, Theorem~3. \href{https://github.com/peteroupc/peteroupc.github.io/blob/19ea86e156f225654f030c0c1fa1714d2bec3a7a/bernsupp.md#L205-L209}{Dated source}.
+\bibitem{occil-supp} Peter Occil, \emph{Supplemental Notes for Bernoulli Factory Algorithms}, 16 October 2026 version, Corollary~3 and Proposition~1(2). \href{https://github.com/peteroupc/peteroupc.github.io/blob/665e3bb97a5744402df0bfdb650881df50337e8a/bernsupp.md#L797-L810}{Dated source}.
+\bibitem{nacu-peres} \c{S}erban Nacu and Yuval Peres, \emph{Fast simulation of new coins from old}, Ann. Appl. Probab. \textbf{15} (2005), 93--115. \href{https://doi.org/10.1214/105051604000000549}{doi:10.1214/105051604000000549}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

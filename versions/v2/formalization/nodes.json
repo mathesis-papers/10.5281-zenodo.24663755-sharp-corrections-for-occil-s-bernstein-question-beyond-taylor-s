@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:occil-convex-bernstein-corrections:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "23c6f709757dbfa225e07c5a6a38b5aafbab81ca",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/23c6f709757dbfa225e07c5a6a38b5aafbab81ca/D5/S3/Analytic/SeriesInequalities/OccilBernsteinCorrectionRefutation.lean"
+      },
+      "lineage": "collected:occil-convex-bernstein-corrections:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "occil-convex-bernstein-corrections",
+      "scope": "in_scope",
+      "statement": "Let $M\\ge0$ and let $f$ be convex on $[0,1]$ with $M$-Lipschitz derivative. For positive integers $n<m$, write $A_{n,m,j}$ for the degree-$m$ coefficient of $B_nf-B_mf$ at index $0\\le j\\le m$. Then\n\\begin{equation}\n 0\\le A_{n,m,j}\\le \\frac M2\\left(\\frac1n-\\frac1m\\right)\n        \\frac{j(m-j)}{m(m-1)}.\n\\end{equation}\nThe least $c$ that makes every degree-$m$ coefficient of $g_m-g_n$ nonnegative for every $f$ in the class is\n\\begin{equation}\n c_m=\\frac{M\\lfloor m^2/4\\rfloor}{2m(m-1)}.\n\\end{equation}\nFor curvature-$M$ quadratics this threshold is exact for each $n<m$. If $c\\ge M/8$, then $0\\le f-g_n\\le c/n$ on $[0,1]$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp corrections for Occil's Bernstein question: beyond Taylor's counterexample",
+      "toolchain": null,
+      "version": 2,
+      "work": "occil-convex-bernstein-corrections"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:occil-convex-bernstein-corrections:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "23c6f709757dbfa225e07c5a6a38b5aafbab81ca",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/23c6f709757dbfa225e07c5a6a38b5aafbab81ca/D5/S3/Analytic/SeriesInequalities/OccilBernsteinCorrectionRefutation.lean"
+      },
+      "lineage": "collected:occil-convex-bernstein-corrections:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "occil-convex-bernstein-corrections",
+      "scope": "in_scope",
+      "statement": "The least common $c$ on all dyadic doublings $n\\mapsto2n$ starting at a dyadic $n_0$ is $M n_0/[4(2n_0-1)]$. It is $M/4$, $M/6$ or $M/7$ for $n_0=1$, $2$ or $4$, respectively. For $M=2a$ the single-doubling threshold is $a n/[2(2n-1)]$. For $0<M<8$ these constants are sharp even when restricted to symmetric $f:[0,1]\\to(0,1]$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp corrections for Occil's Bernstein question: beyond Taylor's counterexample",
+      "toolchain": null,
+      "version": 2,
+      "work": "occil-convex-bernstein-corrections"
+    }
+  ]
+}

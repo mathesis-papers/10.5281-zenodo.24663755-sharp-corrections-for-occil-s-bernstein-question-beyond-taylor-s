@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 59701,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "c60b4f04ddb2abb4101fe9a62623b945de825d7937e74fcebb23e492bf946a5a",
+      "sha256": "c60b4f04ddb2abb4101fe9a62623b945de825d7937e74fcebb23e492bf946a5a"
+    },
+    "source": {
+      "bytes": 7392,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "18f42b50c3b4bda119120f735f9f4a511c09a036bfc0b6f2add75645324443c9",
+      "sha256": "18f42b50c3b4bda119120f735f9f4a511c09a036bfc0b6f2add75645324443c9"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Jessica Taylor's counterexample to Peter Occil's two convex Bernstein corrections, posed in the first item after the final ‘Prove or disprove’ in ‘Other Questions’ of the 17 October 2026 version of Open Questions on the Bernoulli Factory Problem. For symmetric strictly convex quadratics, both proposed increments have a negative Bernstein coefficient in every representation degree. For convex functions with M-Lipschitz derivative, the least constant c that makes the increment from B_n f − c/n to B_m f − c/m coefficientwise nonnegative in degree m > n is M floor(m²/4)/[2m(m−1)]. The bound uses the variance of sampling without replacement and gives uniform convergence from below. It yields the sharp dyadic constant M/6 starting at n = 2 and recovers Occil’s M/7 starting at n = 4.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "23c6f709757dbfa225e07c5a6a38b5aafbab81ca",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/23c6f709757dbfa225e07c5a6a38b5aafbab81ca/D5/S3/Analytic/SeriesInequalities/OccilBernsteinCorrectionRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 59701,
+      "sha256": "c60b4f04ddb2abb4101fe9a62623b945de825d7937e74fcebb23e492bf946a5a",
+      "url": "/api/v1/collected-papers/occil-convex-bernstein-corrections/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-30T05:01:33.697446258Z",
+    "record": "occil-convex-bernstein-corrections",
+    "repository_name": "occil-convex-bernstein-corrections",
+    "source": {
+      "bytes": 7392,
+      "sha256": "18f42b50c3b4bda119120f735f9f4a511c09a036bfc0b6f2add75645324443c9",
+      "url": "/api/v1/collected-papers/occil-convex-bernstein-corrections/files/source?version=2"
+    },
+    "title": "Sharp corrections for Occil's Bernstein question: beyond Taylor's counterexample",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-11-30T05:01:33.697446258Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "occil-convex-bernstein-corrections"
+  }
+}

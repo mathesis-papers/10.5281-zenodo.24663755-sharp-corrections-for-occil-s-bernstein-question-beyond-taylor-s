@@ -1,0 +1,15 @@
+{
+  "id": "occil-convex-bernstein-corrections",
+  "revision": 2,
+  "problem_ids": ["occil-convex-bernstein-corrections"],
+  "topic": "The two convex Bernstein corrections in Peter Occil's Open Questions on the Bernoulli Factory Problem",
+  "title": "Sharp corrections for Occil's Bernstein question: beyond Taylor's counterexample",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We extend Jessica Taylor's counterexample to Peter Occil's two convex Bernstein corrections, posed in the first item after the final ‘Prove or disprove’ in ‘Other Questions’ of the 17 October 2026 version of Open Questions on the Bernoulli Factory Problem. For symmetric strictly convex quadratics, both proposed increments have a negative Bernstein coefficient in every representation degree. For convex functions with M-Lipschitz derivative, the least constant c that makes the increment from B_n f − c/n to B_m f − c/m coefficientwise nonnegative in degree m > n is M floor(m²/4)/[2m(m−1)]. The bound uses the variance of sampling without replacement and gives uniform convergence from below. It yields the sharp dyadic constant M/6 starting at n = 2 and recovers Occil’s M/7 starting at n = 4.",
+  "summary": "The Lean declaration branch_refutations proves the two original coefficient refutations via the degree-four witness; result negates their conjunction. Written proofs give the all-degree obstruction, the quartic failure of the midpoint lower-bound condition, the sharp curvature-class bound and the lower/upper construction. The companion exact-arithmetic checks cover a finite grid of functions and degrees and the quartic calculation.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/23c6f709757dbfa225e07c5a6a38b5aafbab81ca/D5/S3/Analytic/SeriesInequalities/OccilBernsteinCorrectionRefutation.lean"
+}
